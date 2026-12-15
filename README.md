@@ -16,7 +16,7 @@ Not stored in this repo. Download from Kaggle:
 The data has no marketing spend, so CAC will be modeled using clearly labeled assumptions with sensitivity analysis.
 
 ## Status
-Completed: conversion, sales cycle, seller activation.
+Completed: conversion, sales cycle, seller activation, retention, 90-day revenue. Next: CAC and LTV assumptions.
 
 ## Early findings (leads from 2017-2018, revenue in BRL)
 
