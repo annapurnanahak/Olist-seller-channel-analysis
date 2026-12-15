@@ -17,6 +17,7 @@ The data has no marketing spend, so CAC will be modeled using clearly labeled as
 
 ## Status
 Completed: conversion, sales cycle, seller activation.
+
 ## Early findings (leads from 2017-2018, revenue in BRL)
 
 | Channel | Leads | Deals | Conversion | Median days to close | Active sellers | Activation | Revenue per closed seller |
@@ -42,3 +43,13 @@ Completed: conversion, sales cycle, seller activation.
 - "Unknown" is a data-quality gap, not a channel.
 - Channels with fewer than about 30 deals (referral, email, display, other, other publicities) are too small to judge.
 - Revenue is item price, not Olist's income, and sellers who joined later had less time to receive orders.
+
+  ## Retention and fair comparison (first 90 days after joining)
+
+![Retention heatmap](outputs/seller_retention_heatmap.png)
+
+- Sellers ramp up slowly: only 10-20% receive an order in their first 30 days, activity peaks in months 1-3 (about 30-38% of closed sellers), then fades by months 5-6.
+- Paid search retains best (21% still active in month 6); social starts slowest and fades.
+- On a fair 90-day window, revenue per seller: organic search 509 BRL (234 sellers), paid search 481 (166), social 260 (65), direct traffic 197 (53).
+- Direct traffic closes fast and activates well but brings the smallest sellers, which supports Hypothesis 2.
+- Caveat: later months rest on fewer sellers, so they are noisier. Revenue is item price in BRL, not Olist's income.
