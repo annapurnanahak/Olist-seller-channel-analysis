@@ -46,7 +46,7 @@ Completed: conversion, sales cycle, seller activation, retention, 90-day revenue
 
   ## Retention and fair comparison (first 90 days after joining)
 
-![Retention heatmap](outputs/seller_retention_heatmap.png)
+![Retention heatmap](outputs/download(1)
 
 - Sellers ramp up slowly: only 10-20% receive an order in their first 30 days, activity peaks in months 1-3 (about 30-38% of closed sellers), then fades by months 5-6.
 - Paid search retains best (21% still active in month 6); social starts slowest and fades.
