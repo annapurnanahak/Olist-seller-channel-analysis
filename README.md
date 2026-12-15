@@ -16,4 +16,29 @@ Not stored in this repo. Download from Kaggle:
 The data has no marketing spend, so CAC will be modeled using clearly labeled assumptions with sensitivity analysis.
 
 ## Status
-In progress. Step 1: conversion by channel.
+Completed: conversion, sales cycle, seller activation.
+## Early findings (leads from 2017-2018, revenue in BRL)
+
+| Channel | Leads | Deals | Conversion | Median days to close | Active sellers | Activation | Revenue per closed seller |
+|---|---|---|---|---|---|---|---|
+| Paid search | 1,586 | 195 | 12.3% | 15 | 101 of 195 | 51.8% | 784 |
+| Organic search | 2,296 | 271 | 11.8% | 14 | 112 of 271 | 41.3% | 764 |
+| Direct traffic | 499 | 56 | 11.2% | 10 | 31 of 56 | 55.4% | 391 |
+| Referral | 284 | 24 | 8.5% | 18.5 | 9 of 24 | 37.5% | 745 |
+| Social | 1,350 | 75 | 5.6% | 30 | 31 of 75 | 41.3% | 579 |
+| Email | 493 | 15 | 3.0% | 21 | 6 of 15 | 40.0% | 566 |
+| Display | 118 | 6 | 5.1% | 8.5 | 2 of 6 | 33.3% | 154 |
+| Other publicities | 65 | 3 | 4.6% | 35 | 0 of 3 | 0.0% | 0 |
+| Other | 150 | 4 | 2.7% | 9 | 2 of 4 | 50.0% | 1,722 |
+| Unknown | 1,099 | 179 | 16.3% | 11 | 81 of 179 | 45.3% | 1,193 |
+
+**Key takeaways**
+- Hypothesis 1 supported: organic search has the most leads, but paid search converts better.
+- Hypothesis 3 supported: only 375 of 828 closed sellers (45%) received an order after joining, so conversion overstates channel quality.
+- Social is the weakest channel: 5.6% conversion, the slowest close (30 days), and below-average revenue per seller.
+- Hypothesis 2 is not clearly supported: paid search is strong on both conversion and revenue.
+
+**Caveats**
+- "Unknown" is a data-quality gap, not a channel.
+- Channels with fewer than about 30 deals (referral, email, display, other, other publicities) are too small to judge.
+- Revenue is item price, not Olist's income, and sellers who joined later had less time to receive orders.
