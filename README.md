@@ -56,3 +56,17 @@ Completed: conversion, sales cycle, seller activation, retention, 90-day revenue
 
  Important note
  **Take rate:** Olist's commission is assumed (15% / 21% / 23%) from an unverified third-party source. See ASSUMPTIONS.md. Results are tested under all three cases.
+
+
+ ## Economics: what can each channel afford? (base case, 3:1 LTV:CAC target)
+
+| Channel | Olist income per closed seller, first 90 days (BRL) | Max affordable cost per closed seller | Max affordable cost per lead |
+|---|---|---|---|
+| Paid search | 125 (166 sellers) | 42 | 5.2 |
+| Organic search | 123 (234 sellers) | 41 | 4.8 |
+| Social | 71 (65 sellers) | 24 | 1.3 |
+| Direct traffic | 53 (53 sellers) | 18 | 2.0 |
+
+- The channel ranking is identical under the low (15%), base (21%) and high (23%) commission cases, so the conclusion does not depend on the unverified fee.
+- Paid and organic search are about equal in value. Social is the weakest once conversion and seller value are combined.
+- Caveat: commission is an assumption (see ASSUMPTIONS.md); 90-day income is a conservative window.
