@@ -53,3 +53,6 @@ Completed: conversion, sales cycle, seller activation, retention, 90-day revenue
 - On a fair 90-day window, revenue per seller: organic search 509 BRL (234 sellers), paid search 481 (166), social 260 (65), direct traffic 197 (53).
 - Direct traffic closes fast and activates well but brings the smallest sellers, which supports Hypothesis 2.
 - Caveat: later months rest on fewer sellers, so they are noisier. Revenue is item price in BRL, not Olist's income.
+
+ Important note
+ **Take rate:** Olist's commission is assumed (15% / 21% / 23%) from an unverified third-party source. See ASSUMPTIONS.md. Results are tested under all three cases.
